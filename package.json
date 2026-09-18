@@ -4,6 +4,10 @@
   "description": "Language support for the Raven programming language",
   "version": "0.0.1",
   "publisher": "azurenightlock",
+  "type": "module",
+  "scripts": {
+    "grammar": "node scripts/generate.js"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -19,7 +23,8 @@
         ],
         "extensions": [
           ".rvn"
-        ]
+        ],
+        "configuration": "./language-configuration.json"
       }
     ],
     "grammars": [
@@ -28,6 +33,14 @@
         "scopeName": "source.raven",
         "path": "./syntaxes/raven.tmLanguage.json"
       }
-    ]
+    ],
+    "configurationDefaults": {
+      "[raven]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false,
+        "files.eol": "\n"
+      }
+    }
   }
 }

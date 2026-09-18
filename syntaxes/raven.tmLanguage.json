@@ -12,19 +12,35 @@
     },
     {
       "name": "constant.numeric.raven",
-      "match": "\\b[0-9]+\\b"
+      "match": "\\b\\d+(?:\\.\\d+)?\\b"
     },
     {
       "name": "storage.type.raven",
-      "match": "\\b(html|int|str)\\b"
+      "match": "\\b(?:int|str|bool|html)\\b"
     },
     {
-      "name": "support.function.raven",
-      "match": "\\b(createElement)\\b"
+      "name": "keyword.control.raven",
+      "match": "\\b(?:createElement|createComponent|if|while|for|func)\\b"
     },
     {
       "name": "variable.other.property.raven",
-      "match": "\\b(textContent|className|class)\\b"
+      "match": "\\b(?:textContent|innerText|innerHTML|id|title|hidden|lang|dir|tabIndex|style|dataset|value|name|type|placeholder|checked|disabled|required|readOnly|multiple|min|max|step|minLength|maxLength|pattern|autocomplete|href|target|download|rel|src|alt|width|height|colSpan|rowSpan|start|reversed)\\b"
+    },
+    {
+      "name": "variable.other.property.special.raven",
+      "match": "\\b(?:class|render)\\b"
+    },
+    {
+      "name": "support.function.event.raven",
+      "match": "\\b(?:onClick)\\b"
+    },
+    {
+      "name": "keyword.operator.raven",
+      "match": "\\*\\*=|\\*\\*|==|!=|>=|<=|&&|\\|\\||\\+=|-=|\\*=|/=|%=|&=|\\^=|\\|=|=|\\+|-|\\*|/|%|>|<|!|\\^"
+    },
+    {
+      "name": "punctuation.raven",
+      "match": "=>|\\(|\\)|\\{|\\}|\\."
     }
   ]
 }
