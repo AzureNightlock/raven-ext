@@ -1,0 +1,30 @@
+{
+  "scopeName": "source.raven",
+  "patterns": [
+    {
+      "name": "comment.line.double-slash.raven",
+      "match": "//.*$"
+    },
+    {
+      "name": "string.quoted.double.raven",
+      "begin": "\"",
+      "end": "\""
+    },
+    {
+      "name": "constant.numeric.raven",
+      "match": "\\b[0-9]+\\b"
+    },
+    {
+      "name": "storage.type.raven",
+      "match": "\\b(html|int|str)\\b"
+    },
+    {
+      "name": "support.function.raven",
+      "match": "\\b(createElement)\\b"
+    },
+    {
+      "name": "variable.other.property.raven",
+      "match": "\\b(textContent|className|class)\\b"
+    }
+  ]
+}

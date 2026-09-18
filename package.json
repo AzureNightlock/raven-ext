@@ -1,0 +1,33 @@
+{
+  "name": "raven-language-support",
+  "displayName": "Raven Language Support",
+  "description": "Language support for the Raven programming language",
+  "version": "0.0.1",
+  "publisher": "azurenightlock",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "raven",
+        "aliases": [
+          "raven"
+        ],
+        "extensions": [
+          ".rvn"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "raven",
+        "scopeName": "source.raven",
+        "path": "./syntaxes/raven.tmLanguage.json"
+      }
+    ]
+  }
+}
